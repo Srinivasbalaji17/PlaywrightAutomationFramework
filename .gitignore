@@ -1,6 +1,7 @@
 # Node Modules
 #########################################################
 node_modules/
+Git/
 
 # Playwright Reports
 #########################################################
@@ -75,6 +76,7 @@ pnpm-lock.yaml
 *.bak
 *.tmp
 *.swp
+
 
 # Playwright Browser Downloads (Optional)
 #########################################################
