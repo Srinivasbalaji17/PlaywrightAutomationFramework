@@ -1,6 +1,9 @@
 # Node Modules
 #########################################################
 node_modules/
+
+# Git installation folder
+#########################################################
 Git/
 
 # Playwright Reports
